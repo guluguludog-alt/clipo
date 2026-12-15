@@ -21,14 +21,14 @@
             <li>Improved plugin management and creation, and refined parts of the interface.</li>
         </ul>
     ]]></description>
-    <pubDate>Tue, 15 Dec 2026 23:21:57 +0800</pubDate>
+    <pubDate>Wed, 16 Dec 2026 01:50:21 +0800</pubDate>
     <enclosure
         url="https://github.com/guluguludog-alt/clipo/releases/download/v1.3.8/Clipo_Sparkle.dmg"
-        sparkle:version="61"
+        sparkle:version="62"
         sparkle:shortVersionString="1.3.8"
-        length="23570328"
+        length="23680360"
         type="application/octet-stream"
-        sparkle:edSignature="2CTx2rzjaBTzyHOKm45JJgf5Z6K7klv3qylMUX/9TGhUmFHcUMZPSxKOlSJx8C2UgzGhMEXkH4jMHokdiyeAAQ=="
+        sparkle:edSignature="tF8DNTbVDgM4/RQxcvWkoxjPtHqZtc9dSgZwW5NmrlKO4kn9szTdqo8v88A/4HyZMfeChoNO22c2hwuL3D0xCA=="
     />
 </item>
 
