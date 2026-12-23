@@ -4,6 +4,28 @@
         <title>Clipo Changelog</title>
         <language>zh_CN</language>
 <item>
+    <title>Version 1.3.9</title>
+    <description><![CDATA[
+        <ul>
+            <li>修复</li>
+            <li>修复了一些问题。</li>
+            <li>重新设计了引导页。</li>
+            <li>Fixed</li>
+            <li>Fixed several issues.</li>
+            <li>Redesigned the onboarding page.</li>
+        </ul>
+    ]]></description>
+    <pubDate>Wed, 23 Dec 2026 22:14:10 +0800</pubDate>
+    <enclosure
+        url="https://github.com/guluguludog-alt/clipo/releases/download/v1.3.9/Clipo_Sparkle.dmg"
+        sparkle:version="63"
+        sparkle:shortVersionString="1.3.9"
+        length="24067294"
+        type="application/octet-stream"
+        sparkle:edSignature="EdSyLkaXVIzhr2IjOTWriXvo+752YT12lmyCNjOat7KfgLJMLRo93+LwkhTrkhH6qpsbD9Ff4WnvyDaIBdwfCA=="
+    />
+</item>
+<item>
     <title>Version 1.3.8</title>
     <description><![CDATA[
         <ul>
